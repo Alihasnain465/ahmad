@@ -22,4 +22,4 @@ function showLesson(): void {
 }
 
 // Run the program
-showLesson();
+showLesson();aqah
